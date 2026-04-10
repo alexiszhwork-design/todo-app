@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "TodoApp",
+    "slug": "todoapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ]
+  }
+}
